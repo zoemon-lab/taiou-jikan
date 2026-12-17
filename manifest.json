@@ -1,0 +1,27 @@
+{
+  "name": "タイオウジカン｜保護者対応の時間の記録・見える化",
+  "short_name": "タイオウジカン",
+  "description": "記録：はじめる→おわる（タイマー）か、手で「何分」。手段（電話・面談・家庭訪問・連絡帳・メール/アプリ・その他）、内容（連絡・相談・要望・苦情・不登校・友だちトラブル・学習・健康・その他）、相手（家庭の記号：A・B…名前は入れない）、同席（",
+  "id": "/taiou-jikan/",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f4f6f8",
+  "theme_color": "#0d9488",
+  "lang": "ja",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
